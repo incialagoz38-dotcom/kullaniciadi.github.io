@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="tr" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TechNova Bilgisayar | İletişim</title>
+
+  <link rel="stylesheet" href="bootstrap-5.3.3-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="backToTop" class="btn btn-brand rounded-circle shadow">▲</button>
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <img src="images/logo.png" alt="Logo">
+        <span>TechNova</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Ana Sayfa</a></li>
+          <li class="nav-item"><a class="nav-link" href="urunler.html">Ürünler</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link active" href="iletisim.html">İletişim</a></li>
+        </ul>
+
+        <div class="d-flex ms-lg-3 gap-2">
+          <button id="themeToggle" class="btn btn-outline-brand btn-sm">🌙 Tema</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-body-tertiary">
+    <div class="container section-pad">
+      <h1 class="h3 fw-bold mb-1">İletişim</h1>
+      <div class="text-secondary">Teklif, destek veya soru için yaz.</div>
+    </div>
+  </header>
+
+  <main class="container section-pad">
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 fw-bold mb-3">İletişim Bilgileri</h2>
+            <div class="mb-2"><strong>Adres:</strong> Örnek Mah. Bilgisayar Sk. No:1 İstanbul</div>
+            <div class="mb-2"><strong>Telefon:</strong> 0 (212) 000 00 00</div>
+            <div class="mb-3"><strong>E-posta:</strong> info@technova.com</div>
+
+            <h3 class="h6 fw-bold mb-2">Çalışma Saatleri</h3>
+            <ul class="mb-0">
+              <li>Pzt-Cuma: 09:00 - 19:00</li>
+              <li>Cmt: 10:00 - 18:00</li>
+              <li>Paz: Kapalı</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card shadow-sm mt-3" style="width: 400px; ">
+          <div class="card-body">
+            <h2 class="h6 fw-bold mb-3">Harita Alanı</h2>
+            <div class="text-secondary "><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3016.6826701442155!2d29.260200197426915!3d40.87883768908296!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cadc9dfa1e4a87%3A0xd85d03cb7dfdcbbb!2zRmV2emkgw4dha21haywgVGHFn29jYWtsYXLEsSBTay4gMiBCLCAzNDg5OSBQZW5kaWsvxLBzdGFuYnVs!5e0!3m2!1str!2str!4v1765958455537!5m2!1str!2str" width="370" height="430" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+            <div class="border rounded mt-2 p-4 text-center text-secondary">MAP PLACEHOLDER</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h2 class="h5 fw-bold mb-3">Mesaj Gönder</h2>
+
+            <form id="contactForm" class="needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="name">Ad Soyad</label>
+                  <input class="form-control" id="name" type="text" required>
+                  <div class="invalid-feedback">Ad soyad zorunlu.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label" for="email">E-posta</label>
+                  <input class="form-control" id="email" type="email" required>
+                  <div class="invalid-feedback">Geçerli e-posta gir.</div>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label" for="phone">Telefon (opsiyonel)</label>
+                  <input class="form-control" id="phone" type="text" placeholder="05xx xxx xx xx">
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label" for="subject">Konu</label>
+                  <select class="form-select" id="subject" required>
+                    <option value="" selected disabled>Seçiniz</option>
+                    <option>Teklif Talebi</option>
+                    <option>Teknik Destek</option>
+                    <option>Kurumsal İş Birliği</option>
+                    <option>Diğer</option>
+                  </select>
+                  <div class="invalid-feedback">Konu seç.</div>
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label" for="message">Mesaj</label>
+                  <textarea class="form-control" id="message" rows="5" required></textarea>
+                  <div class="invalid-feedback">Mesaj yaz.</div>
+                </div>
+
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="kvkk" required>
+                    <label class="form-check-label" for="kvkk">KVKK metnini okudum ve onaylıyorum.</label>
+                    <div class="invalid-feedback">Onay gerekli.</div>
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <button class="btn btn-brand" type="submit">Gönder</button>
+                </div>
+              </div>
+
+              <div id="form-result"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-top bg-body-tertiary">
+    <div class="container py-4">
+      <div class="d-flex align-items-center gap-2">
+        <div class="c-logo">C</div>
+        <div class="small text-secondary" id="copy-text"></div>
+      </div>
+    </div>
+
+    <script src="bootstrap-5.3.3-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,270 @@
+/* =====================================================
+   TechNova – TURUNCU Tema (Bootstrap 5.3 uyumlu)
+   - :root YOK (hata vermez)
+   - Navbar full turuncu
+   - Linkler pill hover/active
+   - Site bembeyaz değil (soft sıcak zemin)
+   - Dark/Light tema bozulmaz (data-bs-theme)
+   - Görsel boyutları sabit
+===================================================== */
+
+/* ---------- GENEL ---------- */
+.card-img-fixed{
+  width: 100%;
+  height: 300px;   /* BU ÇOK ÖNEMLİ */
+  object-fit: cover;
+}
+
+body{
+  background-color: #f6f0ea; /* beyaz değil */
+  color: #1f2328;
+}
+
+.section-pad{
+  padding: 2rem 0;
+}
+
+/* bg-body-tertiary alanları krem */
+.bg-body-tertiary{
+  background-color: #fff1e4 !important;
+}
+
+/* ---------- NAVBAR (FULL TURUNCU) ---------- */
+.navbar{
+  background-color: #ff8c00 !important;
+  border-bottom: 4px solid rgba(0,0,0,.10);
+}
+
+/* logo */
+.navbar-brand img{
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: .7rem;
+  border: 2px solid rgba(0,0,0,.18);
+  background: #fff;
+}
+
+.navbar-brand span{
+  color: #111 !important;
+  font-weight: 900;
+  letter-spacing: .2px;
+}
+
+/* nav linkler */
+.navbar .nav-link{
+  color: #111 !important;
+  font-weight: 800;
+  padding: .45rem .85rem !important;  /* pill için */
+  border-radius: 999px;
+  transition: background-color .15s ease, transform .15s ease;
+}
+
+/* pill hover */
+.navbar .nav-link:hover{
+  background-color: rgba(255,255,255,.35);
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
+/* pill active */
+.navbar .nav-link.active{
+  background-color: rgba(0,0,0,.12);
+  box-shadow: inset 0 0 0 2px rgba(0,0,0,.14);
+  text-decoration: none;
+}
+
+/* hamburger görünür */
+.navbar .navbar-toggler{
+  border-color: rgba(0,0,0,.30);
+}
+.navbar .navbar-toggler-icon{
+  filter: invert(0);
+}
+
+/* ---------- BUTONLAR ---------- */
+.btn-brand{
+  background-color: #ff6a00;
+  border-color: #ff6a00;
+  color: #111;
+  font-weight: 900;
+}
+.btn-brand:hover{
+  background-color: #ff7a00;
+  border-color: #ff7a00;
+  color: #111;
+}
+
+.btn-outline-brand{
+  border: 2px solid #111;
+  color: #111;
+  font-weight: 900;
+  background: rgba(255,255,255,.10);
+}
+.btn-outline-brand:hover{
+  background-color: rgba(255,255,255,.35);
+  color: #111;
+  border-color: #111;
+}
+
+/* Tema butonu (navbar üstünde kaybolmasın) */
+#themeToggle{
+  border: 2px solid #111 !important;
+  color: #111 !important;
+  background: rgba(255,255,255,.10) !important;
+}
+#themeToggle:hover{
+  background: rgba(255,255,255,.35) !important;
+}
+
+/* ---------- KARTLAR (TURUNCU DETAY) ---------- */
+.card{
+  background-color: #ffffff;
+  border: 1px solid #e9ecef;
+  border-radius: 1rem;
+  box-shadow: 0 8px 18px rgba(0,0,0,.07);
+  overflow: hidden;
+  position: relative;
+}
+
+/* turuncu şerit */
+.card::before{
+  content:"";
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 6px;
+  background: linear-gradient(90deg, #ff6a00, #ff8c00);
+}
+
+.card:hover{
+  box-shadow: 0 10px 24px rgba(0,0,0,.10);
+}
+
+/* ---------- GÖRSEL BOYUTLARI (SABİT) ---------- */
+.hero-img{
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 1rem;
+  border: 4px solid rgba(255,140,0,.25);
+}
+
+.store-img{
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 1rem;
+  border: 4px solid rgba(255,140,0,.20);
+}
+
+.card-img-fixed{
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.blog-img{
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.team-img{
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 999px;
+  border: 4px solid #ff8c00;
+}
+
+/* ---------- LINKLER ---------- */
+a{ text-decoration: none; }
+a:hover{ text-decoration: none; }
+
+.link-secondary:hover{
+  color: #ff6a00 !important;
+}
+
+/* ---------- BACK TO TOP ---------- */
+#backToTop{
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  display: none;
+  z-index: 1050;
+  background-color: #ff6a00;
+  border-color: #ff6a00;
+  color: #111;
+  font-weight: 900;
+}
+
+/* ---------- FOOTER ---------- */
+footer{
+  background-color: #141414;
+  color: #e6e6e6;
+  border-top: 5px solid #ff8c00;
+}
+
+footer a{
+  color: #ffd2a3;
+}
+footer a:hover{
+  color: #ffffff;
+}
+
+/* C logosu turuncu */
+.c-logo{
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 2px solid #ff8c00;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  line-height: 1;
+  color: #ff8c00;
+}
+
+/* tablo */
+.table thead th{ white-space: nowrap; }
+
+/* başlıklar */
+h1,h2,h3{ letter-spacing: .2px; }
+
+/* =====================================================
+   DARK MODE (Bootstrap data-bs-theme="dark")
+===================================================== */
+[data-bs-theme="dark"] body{
+  background-color: #0f1115;
+  color: #f2f2f2;
+}
+
+[data-bs-theme="dark"] .bg-body-tertiary{
+  background-color: #151923 !important;
+}
+
+[data-bs-theme="dark"] .card{
+  background-color: #121826;
+  border-color: rgba(255,255,255,.08);
+  box-shadow: 0 10px 26px rgba(0,0,0,.45);
+}
+
+[data-bs-theme="dark"] .card::before{
+  background: linear-gradient(90deg, #ff6a00, #ff8c00);
+}
+
+/* Navbar dark modda da turuncu kalsın */
+[data-bs-theme="dark"] .navbar{
+  background-color: #ff8c00 !important;
+}
+
+/* Tema butonu dark modda da okunur */
+[data-bs-theme="dark"] #themeToggle{
+  border-color: #111 !important;
+  color: #111 !important;
+  background: rgba(255,255,255,.10) !important;
+}
+[data-bs-theme="dark"] #themeToggle:hover{
+  background: rgba(255,255,255,.35) !important;
+}
